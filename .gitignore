@@ -1,0 +1,5 @@
+pc-health-report.html
+pc-health-report.json
+*.log
+*.tmp
+*.exe
